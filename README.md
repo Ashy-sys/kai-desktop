@@ -91,7 +91,7 @@ The allowlisted launcher supports Calculator, Notepad, File Explorer, and Window
 
 ### Settings, privacy, and always-on behavior
 
-Settings persist locally and cover display name, Kai visibility, fullscreen preference, reduced motion, startup, provider selection, and approved extra roots. Start with Windows uses the current user's `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` entry, requires no administrator rights, avoids duplicates, and removes the same named entry when disabled. The stored setting is reconciled with the registry.
+Settings persist locally and cover display name, Kai visibility, fullscreen preference, reduced motion, startup, provider selection, and approved extra roots. Start with Windows uses the current user's `HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run` entry, requires no administrator rights, avoids duplicates, and removes the same named entry when disabled. The stored setting is reconciled with the registry.
 
 Search identifies paths; it does not read file contents. Direct local searches stay on the PC. For an online tool-assisted search, Kai sends only the bounded result metadata needed to answer and withholds full paths and file contents. Model output can invoke only explicit registered capabilities and can never become a shell command. Kai has no permanent microphone recording or background network polling.
 
@@ -138,3 +138,9 @@ Recent commands and search terms are saved in `memory.json` under Kai's per-user
 7. Exit Kai from the tray, start it manually, and confirm normal Island behavior.
 
 These reboot/login and monitor/WebView timing checks require a real interactive Windows session and are not claimed by automated compilation alone.
+
+## License
+
+Kai Desktop is licensed under the MIT License. You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions in the [LICENSE](LICENSE) file.
+
+See [LICENSE](LICENSE) for the full license text.
